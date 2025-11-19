@@ -1,0 +1,8 @@
+pandas
+boto3
+psycopg2-binary
+pymssql
+requests
+sqlalchemy
+python-dotenv
+seaborn
